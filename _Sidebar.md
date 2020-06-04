@@ -1,5 +1,4 @@
 # Follow Along
-***
 ## Scratch
 1. Chapter 1 
 2. 
